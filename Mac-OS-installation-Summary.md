@@ -32,7 +32,7 @@ You can do it by:
 
 **!!You must make sure all projects are compiled under the same Java Compiler!!**
 
-### 2. Failed to generate Lexer and Parser
+### 2. Fail to generate Lexer and Parser
 
 As Ultimate can accept many different input languages, such as Boogie, SMT, and C. It 
 contains some code using flex and bison to automatically generate java files. For instance, in the project 
