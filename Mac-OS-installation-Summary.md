@@ -1,0 +1,5 @@
+For ultimate Automizer, from my side, there are following problems:
+(1) some compiling configurations are out of date, e.g., some projects’ configuration still use jre 1.8 (see MANIFEST.IF). In my computer eclipse selects by default java compiler 1.8 for these projects, even though I globally change to use Java 11. But other projects use jdk 11. This lead to the compiled projects are incompatible because of different java version.
+(2) there are several projects, in which, Lexer.java and Parser.java are automatically generated for their purpose (Maybe for different input languages). Some projects fail to generated Lexer or Parser and therefore fail to compile the project. Refresh these projects can solve the problem. These projects usually have a *.flex file.
+(3) For mac platform, if you want to load GUI environment of automizer, there is an additional plug-in specific to osx. It must be selected manually. I guess Automizer team didn’t configure this.
+Anyway, in order to compile these projects of Automizer, if one is good at java and eclipse, it could easier to do it. I spend some time to figure out the root cause of error messages  to finally make it work.
