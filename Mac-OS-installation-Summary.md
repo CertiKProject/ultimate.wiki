@@ -49,7 +49,7 @@ to refresh all projects. Pay attention to the project `Croccotta`, in my case, i
 After refreshing the project `Croccotta`, the compiling errors are solved.
 
 
-### Fail to load an eclipse application
+### 3. Fail to load an eclipse application
 
 After you successfully make all projects in Ultimate compiled, in macOS, you still cannot start the eclipse application.
 In order to address it. Do the following steps:
